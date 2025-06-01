@@ -2,7 +2,14 @@
 ](https://github.com/barionleg/alltalk_tts/wiki/Home)
 
 
-https://barionleg.github.io/alltalk_tts/system/system/openaittstest.html
+https://barionleg.github.io/alltalk_tts/system/tts_generator/tts_generator.html
+
+![image](https://github.com/user-attachments/assets/a1a9581c-69f9-46bd-8078-d44f1e8ed994)
+
+
+https://barionleg.github.io/alltalk_tts/system/openaittstest.html
+
+![image](https://github.com/user-attachments/assets/93b374e4-8f52-485f-9aa8-ceaf50144ae9)
 
 
 # AllTalk TTS
