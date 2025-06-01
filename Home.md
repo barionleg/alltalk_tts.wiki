@@ -2,6 +2,8 @@
 ](https://github.com/barionleg/alltalk_tts/wiki/Home)
 
 
+large wiki: https://github.com/erew123/alltalk_tts/wiki/Windows-%E2%80%90-Requirements-&-DeepSpeed
+
 https://barionleg.github.io/alltalk_tts/system/tts_generator/tts_generator.html
 
 ![image](https://github.com/user-attachments/assets/a1a9581c-69f9-46bd-8078-d44f1e8ed994)
