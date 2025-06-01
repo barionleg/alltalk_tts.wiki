@@ -1,5 +1,6 @@
 [Welcome to the speakns wiki!](https://github.com/barionleg/speakns/wiki/Home)
 
+
 https://barionleg.github.io/speakns/node_modules/terser/tools/props.html
 
 ![image](https://github.com/user-attachments/assets/07dc2352-ea31-4d57-a961-93e90471ea83)
