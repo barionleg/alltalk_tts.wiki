@@ -2,6 +2,8 @@ AllTalk TTS V2 [Шiki](https://github.com/erew123/alltalk_tts/wiki)
 
 [Key Features in AllTalk V2](https://docs.sillytavern.app/extensions/alltalk/#:~:text=Wiki%20here.-,%F0%9F%9F%A9%20Key%20Features%20in%20AllTalk%20V2,-Multi%2Dengine%20Support)
 
+[Windows Prerequisites](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Standalone-Installation#:~:text=Windows%20Prerequisites)
+
 [Install-‐-Standalone-Installation](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Standalone-Installation)
 
 <!--<img width="571" height="143" alt="image" src="https://github.com/user-attachments/assets/2b5558e6-cf9a-49f2-adcd-2c6f0c796764" />-->
